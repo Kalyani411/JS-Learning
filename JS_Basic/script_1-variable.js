@@ -16,7 +16,7 @@ console.log(firstname,lastname);
 
 //String concatenation
 fullname=firstname+" "+lastname;
-console.log(fullname);
+console.log(fullname); // kalyani desale
 
 //String methods
 console.log(fullname[0])//// first character
@@ -64,7 +64,7 @@ let n3=String(n2);
 console.log(typeof(n3));
 
 //Error and hoisting and temporal dead zone
-console.log(a);
+console.log(a); 
 let a=10; //Because let variables cannot be used before declaration
 
 
